@@ -1,0 +1,5 @@
+// Swapview's version. MARKETING_VERSION (MAJOR.MINOR.PATCH) is set only when a release is made in this
+// app's own session; ordinary development never changes it. Release builds take their build
+// number from Macloving; the build number is never shown anywhere.
+MARKETING_VERSION = 1.0.0
+CURRENT_PROJECT_VERSION = 1

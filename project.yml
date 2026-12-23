@@ -1,0 +1,113 @@
+# Swapview: the window switcher. This file is the source of truth; run `xcodegen generate` after editing
+# and commit the generated Swapview.xcodeproj.
+name: Swapview
+options:
+  bundleIdPrefix: com.macloving
+  deploymentTarget:
+    macOS: "26.0"
+  createIntermediateGroups: true
+  developmentLanguage: en
+configFiles:
+  Debug: Config/Version.xcconfig
+  Release: Config/Version.xcconfig
+packages:
+  SwapviewKit:
+    path: Packages/SwapviewKit
+  # The local checkout (tag 0.6.0): this Mac's GitHub account can't read the private repo by URL. Switch back
+  # to `url: https://github.com/maclovingapp-org/macloving-kit` / `from: 0.6.0` when it can (OWNER-TODO.md).
+  MaclovingKit:
+    url: https://github.com/maclovingapp-org/macloving-kit
+    from: 1.0.0
+    group: Packages
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    MACOSX_DEPLOYMENT_TARGET: "26.0"
+    ARCHS: arm64
+    ONLY_ACTIVE_ARCH: NO
+    ENABLE_HARDENED_RUNTIME: YES
+    DEAD_CODE_STRIPPING: YES
+    CODE_SIGN_STYLE: Automatic
+    DEVELOPMENT_TEAM: ""
+targets:
+  Swapview:
+    type: application
+    platform: macOS
+    sources:
+      - path: App/Sources
+      - path: App/Resources
+        excludes:
+          - "AppIcon.icon"
+          - "AppIcon.icon/**"
+          - "Info.plist"
+          - "Swapview.entitlements"
+      - path: App/Resources/AppIcon.icon
+        type: file
+        buildPhase: resources
+    dependencies:
+      - package: SwapviewKit
+        product: SwapviewCore
+      - package: SwapviewKit
+        product: SwapviewUI
+      - package: MaclovingKit
+        product: MaclovingKit
+      - package: MaclovingKit
+        product: MaclovingOnboarding
+      - sdk: Carbon.framework
+      - sdk: ScreenCaptureKit.framework
+      - sdk: ServiceManagement.framework
+    info:
+      path: App/Resources/Info.plist
+      properties:
+        CFBundleDisplayName: Swapview
+        CFBundleName: Swapview
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSApplicationCategoryType: public.app-category.productivity
+        LSMinimumSystemVersion: "26.0"
+        # A menu bar app: no Dock icon, no place in ⌘Tab.
+        LSUIElement: true
+        NSHumanReadableCopyright: "© 2026 Macloving, a Space Cherries LLC product. All rights reserved."
+        NSPrincipalClass: NSApplication
+        # MaclovingKit sets the Sparkle feed (macloving.app/api/v1/apps/swapview/appcast.xml). The private key is
+        # in the login keychain (generate_keys --account swapview). Never change this once a copy has shipped.
+        SUPublicEDKey: WoC8KDfmmGEbws5l/SOm/XXcj/YNcYyb2VIMgMMO700=
+        SUEnableInstallerLauncherService: false
+    entitlements:
+      path: App/Resources/Swapview.entitlements
+      # No entitlements: Hardened Runtime with no exceptions, no App Sandbox.
+      properties: {}
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.macloving.swapview
+        PRODUCT_NAME: Swapview
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        COMBINE_HIDPI_IMAGES: YES
+        ENABLE_APP_SANDBOX: NO
+        ENABLE_USER_SCRIPT_SANDBOXING: NO
+        GENERATE_INFOPLIST_FILE: NO
+      configs:
+        Debug:
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: DEBUG
+          # The stable Apple Development identity, so privacy grants survive rebuilds.
+          CODE_SIGN_IDENTITY: Apple Development
+        Release:
+          DEPLOYMENT_POSTPROCESSING: YES
+          CODE_SIGN_IDENTITY: Apple Development
+schemes:
+  Swapview:
+    build:
+      targets:
+        Swapview: all
+      # Swapview is Apple silicon only; Sparkle and Xcode's Swift libraries arrive universal.
+      postActions:
+        - name: Thin embedded frameworks to arm64
+          script: '"$SRCROOT/script/thin-frameworks.sh"'
+          settingsTarget: Swapview
+    run:
+      config: Debug
+    test:
+      config: Debug
+    archive:
+      config: Release

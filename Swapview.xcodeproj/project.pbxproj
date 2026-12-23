@@ -1,0 +1,552 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0499F07D1FA39C32EA9AAC70 /* Permissions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 328FA1726DA452A8438FE398 /* Permissions.swift */; };
+		0C11240E847355CD926732D8 /* CommandTabTap.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6D273CC0D82B98D678BE8DE /* CommandTabTap.swift */; };
+		29433D1006127BBC40ECD6F9 /* SwitcherPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D48367B7B54C083FA5E3CFF /* SwitcherPanel.swift */; };
+		2AF2C3600648E8C99B52DFFF /* Onboarding.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20D4DB8FDEF923CDC3DA4F86 /* Onboarding.swift */; };
+		2B4C0229DDFF3129F645716D /* ActivityTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0479DF6A32D13561BA900BB9 /* ActivityTracker.swift */; };
+		3A0E7F25C7B2CA1B4196E1F4 /* SwapviewCore in Frameworks */ = {isa = PBXBuildFile; productRef = 5C7411FE38CFEBE0F0961EE6 /* SwapviewCore */; };
+		3CE9B457B5F7394D283FFF7F /* WindowSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5C0451710439E085943E30E /* WindowSource.swift */; };
+		40D518AFFEFE5AB3936CF2B3 /* AXHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41FA84B2173A3C4FD40CAD86 /* AXHelpers.swift */; };
+		575D3CA98ADF3F3A18F0943E /* Thumbnails.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC034D0C4B958CDD82376622 /* Thumbnails.swift */; };
+		6A5C19AA3EA1B84896B70FB8 /* ScreenCaptureKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = ADFE64E0C5F8BBE4604F5243 /* ScreenCaptureKit.framework */; };
+		6A7AD1AC1FB4008AFA5DB86D /* HotKeys.swift in Sources */ = {isa = PBXBuildFile; fileRef = E30BB7B857B02CC72904C96A /* HotKeys.swift */; };
+		72C6EA027FDF4D27551D90D8 /* SwitcherController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B190D725AA69F5A863AC9EB /* SwitcherController.swift */; };
+		736FB3A4C50835F6A9B5CF59 /* AppController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0A97BFFF4309DE37EB12061 /* AppController.swift */; };
+		73D923F807435FC396EE11F0 /* SettingsWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A3C5903FB40B996EC570E99 /* SettingsWindow.swift */; };
+		798DCF78E67370EC630A699A /* SwapviewUI in Frameworks */ = {isa = PBXBuildFile; productRef = BA15909555CBEF6B5360D28B /* SwapviewUI */; };
+		92AC441512DDB34D33DA9B5F /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = 5F2893F6E7DB96560947B857 /* AppIcon.icon */; };
+		9956FBCFF074712C8E4F5655 /* Carbon.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BC8A81209D210186BA492969 /* Carbon.framework */; };
+		A14C2801023636DAAA0C0D85 /* MaclovingKit in Frameworks */ = {isa = PBXBuildFile; productRef = B9D84F0B1D17817E379E9F59 /* MaclovingKit */; };
+		AF405654AC26ADD010F84A2C /* MaclovingOnboarding in Frameworks */ = {isa = PBXBuildFile; productRef = 615B0E3B0C7191394D187736 /* MaclovingOnboarding */; };
+		AFE29064DDD4B160CD556AB9 /* ServiceManagement.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F9CE042ECE372FF1828EBFD5 /* ServiceManagement.framework */; };
+		C99CB2A8C3E61AF1C45E8CF1 /* SwapviewApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AD37A792D87BBD9881184BF /* SwapviewApp.swift */; };
+		D950DB432485E78783667EA6 /* WindowActions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FB12156369E3E47BF7E260D /* WindowActions.swift */; };
+		DF6FB2E2891F79B2D3A4955E /* DebugSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA212A60F2EEE4D1E3101516 /* DebugSupport.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0479DF6A32D13561BA900BB9 /* ActivityTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityTracker.swift; sourceTree = "<group>"; };
+		0A3C5903FB40B996EC570E99 /* SettingsWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsWindow.swift; sourceTree = "<group>"; };
+		0D48367B7B54C083FA5E3CFF /* SwitcherPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwitcherPanel.swift; sourceTree = "<group>"; };
+		0FB12156369E3E47BF7E260D /* WindowActions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowActions.swift; sourceTree = "<group>"; };
+		20D4DB8FDEF923CDC3DA4F86 /* Onboarding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Onboarding.swift; sourceTree = "<group>"; };
+		328FA1726DA452A8438FE398 /* Permissions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Permissions.swift; sourceTree = "<group>"; };
+		41FA84B2173A3C4FD40CAD86 /* AXHelpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AXHelpers.swift; sourceTree = "<group>"; };
+		4AD37A792D87BBD9881184BF /* SwapviewApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwapviewApp.swift; sourceTree = "<group>"; };
+		4B190D725AA69F5A863AC9EB /* SwitcherController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwitcherController.swift; sourceTree = "<group>"; };
+		57EC65BDB0701C6BEE0E5C7A /* Version.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Version.xcconfig; sourceTree = "<group>"; };
+		5F2893F6E7DB96560947B857 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = wrapper.icon; path = AppIcon.icon; sourceTree = "<group>"; };
+		8CD0371600E94DAD8DD28E60 /* SwapviewKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = SwapviewKit; path = Packages/SwapviewKit; sourceTree = SOURCE_ROOT; };
+		8FFF110F8007417EB4B935DA /* Swapview.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Swapview.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		ADFE64E0C5F8BBE4604F5243 /* ScreenCaptureKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ScreenCaptureKit.framework; path = System/Library/Frameworks/ScreenCaptureKit.framework; sourceTree = SDKROOT; };
+		BC8A81209D210186BA492969 /* Carbon.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Carbon.framework; path = System/Library/Frameworks/Carbon.framework; sourceTree = SDKROOT; };
+		C0A97BFFF4309DE37EB12061 /* AppController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppController.swift; sourceTree = "<group>"; };
+		D5C0451710439E085943E30E /* WindowSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowSource.swift; sourceTree = "<group>"; };
+		D6D273CC0D82B98D678BE8DE /* CommandTabTap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandTabTap.swift; sourceTree = "<group>"; };
+		DC034D0C4B958CDD82376622 /* Thumbnails.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Thumbnails.swift; sourceTree = "<group>"; };
+		E30BB7B857B02CC72904C96A /* HotKeys.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotKeys.swift; sourceTree = "<group>"; };
+		EA212A60F2EEE4D1E3101516 /* DebugSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebugSupport.swift; sourceTree = "<group>"; };
+		F9CE042ECE372FF1828EBFD5 /* ServiceManagement.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ServiceManagement.framework; path = System/Library/Frameworks/ServiceManagement.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		55F92396BC9D858FAF6077E7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3A0E7F25C7B2CA1B4196E1F4 /* SwapviewCore in Frameworks */,
+				798DCF78E67370EC630A699A /* SwapviewUI in Frameworks */,
+				A14C2801023636DAAA0C0D85 /* MaclovingKit in Frameworks */,
+				AF405654AC26ADD010F84A2C /* MaclovingOnboarding in Frameworks */,
+				9956FBCFF074712C8E4F5655 /* Carbon.framework in Frameworks */,
+				6A5C19AA3EA1B84896B70FB8 /* ScreenCaptureKit.framework in Frameworks */,
+				AFE29064DDD4B160CD556AB9 /* ServiceManagement.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0B58D6B11C03E7F465BB9940 /* Debug */ = {
+			isa = PBXGroup;
+			children = (
+				EA212A60F2EEE4D1E3101516 /* DebugSupport.swift */,
+			);
+			path = Debug;
+			sourceTree = "<group>";
+		};
+		1B2876D85E453457907592C6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8FFF110F8007417EB4B935DA /* Swapview.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		294AB43D18FF6454F24BE798 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				0A3C5903FB40B996EC570E99 /* SettingsWindow.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		59A8A86A6BF7F6C42985443B /* App */ = {
+			isa = PBXGroup;
+			children = (
+				DE5114872D7EE1133C052816 /* Resources */,
+				A64A7A29D2344F3C50F4D66F /* Sources */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		6E160608514F73F4FFD8436A /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				20D4DB8FDEF923CDC3DA4F86 /* Onboarding.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		A64A7A29D2344F3C50F4D66F /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				B575E3A18C5D19B382B9C715 /* App */,
+				0B58D6B11C03E7F465BB9940 /* Debug */,
+				6E160608514F73F4FFD8436A /* Onboarding */,
+				DDEB0791B7447DD964977756 /* Services */,
+				294AB43D18FF6454F24BE798 /* Settings */,
+				C809A3B189AA5EFEFE6F0B59 /* Switcher */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		AF72CCA2ADD22B3577F76C38 = {
+			isa = PBXGroup;
+			children = (
+				59A8A86A6BF7F6C42985443B /* App */,
+				CEE86CD5A8204745FD2466F5 /* Config */,
+				EA4A0517431B95BA31BD2E64 /* Packages */,
+				FD0B0C4591C1F261C017D124 /* Frameworks */,
+				1B2876D85E453457907592C6 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B575E3A18C5D19B382B9C715 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				C0A97BFFF4309DE37EB12061 /* AppController.swift */,
+				4AD37A792D87BBD9881184BF /* SwapviewApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		C809A3B189AA5EFEFE6F0B59 /* Switcher */ = {
+			isa = PBXGroup;
+			children = (
+				4B190D725AA69F5A863AC9EB /* SwitcherController.swift */,
+				0D48367B7B54C083FA5E3CFF /* SwitcherPanel.swift */,
+			);
+			path = Switcher;
+			sourceTree = "<group>";
+		};
+		CEE86CD5A8204745FD2466F5 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				57EC65BDB0701C6BEE0E5C7A /* Version.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		DDEB0791B7447DD964977756 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				0479DF6A32D13561BA900BB9 /* ActivityTracker.swift */,
+				41FA84B2173A3C4FD40CAD86 /* AXHelpers.swift */,
+				D6D273CC0D82B98D678BE8DE /* CommandTabTap.swift */,
+				E30BB7B857B02CC72904C96A /* HotKeys.swift */,
+				328FA1726DA452A8438FE398 /* Permissions.swift */,
+				DC034D0C4B958CDD82376622 /* Thumbnails.swift */,
+				0FB12156369E3E47BF7E260D /* WindowActions.swift */,
+				D5C0451710439E085943E30E /* WindowSource.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		DE5114872D7EE1133C052816 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				5F2893F6E7DB96560947B857 /* AppIcon.icon */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		EA4A0517431B95BA31BD2E64 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				8CD0371600E94DAD8DD28E60 /* SwapviewKit */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		FD0B0C4591C1F261C017D124 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				BC8A81209D210186BA492969 /* Carbon.framework */,
+				ADFE64E0C5F8BBE4604F5243 /* ScreenCaptureKit.framework */,
+				F9CE042ECE372FF1828EBFD5 /* ServiceManagement.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0E72968F05A243FBEBAA0DDF /* Swapview */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 43B5A17D5BF8BCA077073AD1 /* Build configuration list for PBXNativeTarget "Swapview" */;
+			buildPhases = (
+				4341FB4C8900396BAB559CC8 /* Sources */,
+				5A5A2E7E8B1D7CD4268703E6 /* Resources */,
+				55F92396BC9D858FAF6077E7 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Swapview;
+			packageProductDependencies = (
+				5C7411FE38CFEBE0F0961EE6 /* SwapviewCore */,
+				BA15909555CBEF6B5360D28B /* SwapviewUI */,
+				B9D84F0B1D17817E379E9F59 /* MaclovingKit */,
+				615B0E3B0C7191394D187736 /* MaclovingOnboarding */,
+			);
+			productName = Swapview;
+			productReference = 8FFF110F8007417EB4B935DA /* Swapview.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		23D4463D4E2AF000FF1D45CE /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					0E72968F05A243FBEBAA0DDF = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = D2458044521360AA8B7501CE /* Build configuration list for PBXProject "Swapview" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = AF72CCA2ADD22B3577F76C38;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				D5E75F2F6B3BD854C10056C0 /* XCRemoteSwiftPackageReference "macloving-kit" */,
+				633DC97566D1E49ADAAD9CFD /* XCLocalSwiftPackageReference "Packages/SwapviewKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 1B2876D85E453457907592C6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0E72968F05A243FBEBAA0DDF /* Swapview */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5A5A2E7E8B1D7CD4268703E6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				92AC441512DDB34D33DA9B5F /* AppIcon.icon in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4341FB4C8900396BAB559CC8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				40D518AFFEFE5AB3936CF2B3 /* AXHelpers.swift in Sources */,
+				2B4C0229DDFF3129F645716D /* ActivityTracker.swift in Sources */,
+				736FB3A4C50835F6A9B5CF59 /* AppController.swift in Sources */,
+				0C11240E847355CD926732D8 /* CommandTabTap.swift in Sources */,
+				DF6FB2E2891F79B2D3A4955E /* DebugSupport.swift in Sources */,
+				6A7AD1AC1FB4008AFA5DB86D /* HotKeys.swift in Sources */,
+				2AF2C3600648E8C99B52DFFF /* Onboarding.swift in Sources */,
+				0499F07D1FA39C32EA9AAC70 /* Permissions.swift in Sources */,
+				73D923F807435FC396EE11F0 /* SettingsWindow.swift in Sources */,
+				C99CB2A8C3E61AF1C45E8CF1 /* SwapviewApp.swift in Sources */,
+				72C6EA027FDF4D27551D90D8 /* SwitcherController.swift in Sources */,
+				29433D1006127BBC40ECD6F9 /* SwitcherPanel.swift in Sources */,
+				575D3CA98ADF3F3A18F0943E /* Thumbnails.swift in Sources */,
+				D950DB432485E78783667EA6 /* WindowActions.swift in Sources */,
+				3CE9B457B5F7394D283FFF7F /* WindowSource.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		3F7BBE30A11693B740241FE2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/Resources/Swapview.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				COMBINE_HIDPI_IMAGES = YES;
+				DEPLOYMENT_POSTPROCESSING = YES;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.macloving.swapview;
+				PRODUCT_NAME = Swapview;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		975504C237854CB6DEB201C2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/Resources/Swapview.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.macloving.swapview;
+				PRODUCT_NAME = Swapview;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+			};
+			name = Debug;
+		};
+		A2ED7F66D2E064873589F8B4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 57EC65BDB0701C6BEE0E5C7A /* Version.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = NO;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		B7A2E9E8B4AEAA010842B3A5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 57EC65BDB0701C6BEE0E5C7A /* Version.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = NO;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		43B5A17D5BF8BCA077073AD1 /* Build configuration list for PBXNativeTarget "Swapview" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				975504C237854CB6DEB201C2 /* Debug */,
+				3F7BBE30A11693B740241FE2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D2458044521360AA8B7501CE /* Build configuration list for PBXProject "Swapview" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A2ED7F66D2E064873589F8B4 /* Debug */,
+				B7A2E9E8B4AEAA010842B3A5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		633DC97566D1E49ADAAD9CFD /* XCLocalSwiftPackageReference "Packages/SwapviewKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/SwapviewKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		D5E75F2F6B3BD854C10056C0 /* XCRemoteSwiftPackageReference "macloving-kit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/maclovingapp-org/macloving-kit";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		5C7411FE38CFEBE0F0961EE6 /* SwapviewCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SwapviewCore;
+		};
+		615B0E3B0C7191394D187736 /* MaclovingOnboarding */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D5E75F2F6B3BD854C10056C0 /* XCRemoteSwiftPackageReference "macloving-kit" */;
+			productName = MaclovingOnboarding;
+		};
+		B9D84F0B1D17817E379E9F59 /* MaclovingKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D5E75F2F6B3BD854C10056C0 /* XCRemoteSwiftPackageReference "macloving-kit" */;
+			productName = MaclovingKit;
+		};
+		BA15909555CBEF6B5360D28B /* SwapviewUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SwapviewUI;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 23D4463D4E2AF000FF1D45CE /* Project object */;
+}
